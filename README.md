@@ -169,9 +169,9 @@ Interacting with Nexus:
 
 *If Nexus reclaimed your time, consider bestowing a star ⭐*
 
-[![GitHub Stars](https://img.shields.io/github/stars/m-shamim09/Personal-Task-Automation-Agent?style=social)](https://github.com/m-shamim09/The-Autonomous-Digital-Executive-for-the-Hyper-Productive)
+[![GitHub Stars](https://img.shields.io/github/stars/taha-codes09/Personal-Task-Automation-Agent?style=social)](https://github.com/taha-codes09/The-Autonomous-Digital-Executive-for-the-Hyper-Productive)
 
-**Developed by Daniel**
+**Developed by Taha**
 
 </div>
 
@@ -187,8 +187,8 @@ Interacting with Nexus:
 
 ## Author & Contact
 
-- **Author:** Muhammad Shamim
-- **GitHub:** [@m-shamim09](https://github.com/m-shamim09)
-- **Email:** [mshamim.work@gmail.com](mailto:mshamim.work@gmail.com)
-- **Profile:** https://github.com/m-shamim09
+- **Author:** Muhammad Taha
+- **GitHub:** [@taha-codes09](https://github.com/taha-codes09)
+- **Email:** [taha.coder.work@gmail.com](mailto:taha.coder.work@gmail.com)
+- **Profile:** https://github.com/taha-codes09
 
