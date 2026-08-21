@@ -171,7 +171,7 @@ Interacting with Nexus:
 
 [![GitHub Stars](https://img.shields.io/github/stars/taha-codes09/Personal-Task-Automation-Agent?style=social)](https://github.com/taha-codes09/The-Autonomous-Digital-Executive-for-the-Hyper-Productive)
 
-**Developed by Taha**
+**
 
 </div>
 
@@ -186,9 +186,9 @@ Interacting with Nexus:
 ---
 
 ## Author & Contact
+- **Author**: Muhammad Taha
+- **GitHub**: [@taha-codes09](https://github.com/taha-codes09)
+- **Email**: [taha.coder.work@gmail.com](mailto:taha.coder.work@gmail.com)
+- **Profile**: [https://github.com/taha-codes09](https://github.com/taha-codes09)
 
-- **Author:** Muhammad Taha
-- **GitHub:** [@taha-codes09](https://github.com/taha-codes09)
-- **Email:** [taha.coder.work@gmail.com](mailto:taha.coder.work@gmail.com)
-- **Profile:** https://github.com/taha-codes09
-
+Developed by Taha
