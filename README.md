@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 ![Nexus AI Banner](assets/banner.png)
 
@@ -7,7 +7,7 @@
 
 <br/>
 
-[![Version](https://img.shields.io/badge/Version-1.0.0-blueviolet?style=for-the-badge)](https://github.com/m-shamim09/The-Autonomous-Digital-Executive-for-the-Hyper-Productive)
+[![Version](https://img.shields.io/badge/Version-1.0.0-blueviolet?style=for-the-badge)](https://github.com/taha-codes09/The-Autonomous-Digital-Executive-for-the-Hyper-Productive)
 [![Engine](https://img.shields.io/badge/Engine-Gemini_Pro-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev)
 [![Stack](https://img.shields.io/badge/Stack-LangChain_Orchestration-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)](https://langchain.com)
 [![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)](./LICENSE)
@@ -111,7 +111,7 @@ graph TD
 ### 1. Zero-Touch Installation
 ```bash
 # Clone the intelligence
-git clone https://github.com/m-shamim09/The-Autonomous-Digital-Executive-for-the-Hyper-Productive
+git clone https://github.com/taha-codes09/The-Autonomous-Digital-Executive-for-the-Hyper-Productive
 cd Personal-Task-Automation-Agent
 
 # Initialize Environment
